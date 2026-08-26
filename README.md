@@ -34,6 +34,15 @@ O projeto está em desenvolvimento front-end inicial, com a estrutura principal 
 - responsividade básica para dispositivos móveis;
 - identidade visual consistente da marca.
 
+## Próximos passos
+
+Criar novas páginas para os tópicos da estrutura atual:
+
+- Metódos
+- Planilhas
+- Planos
+- Links de acesso
+
 ## Tecnologias utilizadas
 
 - HTML5
@@ -62,4 +71,4 @@ Em andamento: layout principal já construído e visualmente definido, com foco 
 
 ## Autor
 
-Lucas Tenório França
+Lucas Tenório 
